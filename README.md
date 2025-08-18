@@ -45,56 +45,7 @@
 
 ## ⚙️ Установка и запуск
 
-git clone https://github.com/your-username/KhayamBot.git
-cd KhayamBot
-
-### 2. Создание виртуального окружения
-python -m venv .venv
-source .venv/bin/activate   # Linux / MacOS
-.venv\Scripts\activate      # Windows
-
-### 3. Установка зависимостей
-pip install -r requirements.txt
-
-### 4. Настройка переменных окружения
-Создай файл .env в корне проекта:
-
-TELEGRAM_TOKEN=your_telegram_bot_token
-FOLDER_ID=your_folder_id_if_needed
-PROMPT_FILE=system_prompt.txt
-
-### 5. Подготовка базы
-
-Убедись, что в папке data/ есть файл khayyam.txt со стихами.
-При первом запуске бот автоматически создаст векторную базу.
-
-### 6. Запуск
-python bot.py
-
-🚀 Пример использования
-
-Пишешь боту:
-Расскажи про вино и любовь
-
-Ответ:
-Стих Хайяма, наиболее близкий по смыслу, текст в стиле рассуждений Хайяма, генерация иллюстрации к ответу
-
-📌 План развития
-
- Добавить веб-интерфейс для поиска стихов
- Поддержка других авторов
- Возможность добавлять стихи пользователями
- Сохранение истории запросов
-
-📝 Лицензия
-
-MIT License. Свободно использовать, модифицировать и распространять.
----
-
-
-
 ### 1. Клонирование репозитория
-```bash
 git clone https://github.com/your-username/KhayamBot.git
 cd KhayamBot
 
@@ -140,5 +91,3 @@ python bot.py
 
 MIT License. Свободно использовать, модифицировать и распространять.
 ---
-
-
